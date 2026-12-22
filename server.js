@@ -6,12 +6,12 @@ const path = require('path');
 const connectDB = require('./db');
 
 // Import routes
-const authRoutes = require('./routes/authRoutes');
-const busRoutes = require('./routes/busRoutes');
-const routeRoutes = require('./routes/routeRoutes');
-const bookingRoutes = require('./routes/bookingRoutes');
-const userRoutes = require('./routes/userRoutes');
-const paymentRoutes = require('./routes/paymentRoutes');
+const authRoutes = require('./authRoutes');
+const busRoutes = require('./busRoutes');
+const routeRoutes = require('./routeRoutes');
+const bookingRoutes = require('./bookingRoutes');
+const userRoutes = require('./userRoutes');
+const paymentRoutes = require('./paymentRoutes');
 
 const app = express();
 
