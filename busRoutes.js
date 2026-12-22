@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const Bus = require('../models/Bus');
+const Bus = require('./Bus');
 const authMiddleware = require('../middleware/authMiddleware');
 const adminMiddleware = require('../middleware/adminMiddleware');
 const multer = require('multer');
