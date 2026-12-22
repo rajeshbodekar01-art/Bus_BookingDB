@@ -2,7 +2,7 @@ const express = require('express');
 const router = express.Router();
 const jwt = require('jsonwebtoken');
 const User = require('./User');
-const authMiddleware = require('../middleware/authMiddleware');
+const authMiddleware = require('./authMiddleware');
 
 // Generate JWT Token
 const generateToken = (id) => {
