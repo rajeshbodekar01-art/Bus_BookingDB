@@ -7,7 +7,7 @@ const connectDB = require('./db');
 
 // Import routes
 const authRoutes = require('./authRoutes');
-const busRoutes = require('./routes/busRoutes');
+const busRoutes = require('./busRoutes');
 const routeRoutes = require('./routes/routeRoutes');
 const bookingRoutes = require('./routes/bookingRoutes');
 const userRoutes = require('./routes/userRoutes');
